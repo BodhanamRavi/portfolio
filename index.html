@@ -202,19 +202,19 @@ footer a{font-family:var(--mono);font-size:14px}
       </div>
     </div>
 
-    <a class="feature" href="#xai" style="text-decoration:none;color:inherit">
+    <a class="feature" href="#models" style="text-decoration:none;color:inherit">
       <div class="txt">
         <span class="new">Newest artifact</span>
-        <h3>Opening the Black Box: Explainable AI</h3>
-        <p class="muted">An infographic on why LLMs are hard to explain, how OpenAI, Anthropic, Google and Meta are making them more transparent, and how validation and metrics build trust.</p>
+        <h3>Bigger Isn’t Always Better: Choosing a Pre-Trained Model</h3>
+        <p class="muted">A decision matrix comparing twelve language, vision and tabular models on size, accuracy, speed and explainability, backed by my own CPU benchmark.</p>
         <span class="btn" style="justify-self:start">Open project →</span>
       </div>
-      <div class="peek"><img src="xai/XAI_Infographic.jpg" alt="" width="1280" height="4380"></div>
+      <div class="peek"><img src="models/Decision_Matrix.jpg" alt="" width="1440" height="4034"></div>
     </a>
 
     <div class="tiles">
       <a class="tile" href="#about"><span class="eyebrow">About</span><h3>Who I am</h3><p>Ten years of cloud and DevOps engineering, now moving into MLOps.</p><span class="go">Read more →</span></a>
-      <a class="tile" href="#work"><span class="eyebrow">Work</span><h3>Four projects</h3><p>Explainable AI, LLM training costs, neural network experiments and a training-data case study.</p><span class="go">See projects →</span></a>
+      <a class="tile" href="#work"><span class="eyebrow">Work</span><h3>Five projects</h3><p>Model selection, explainable AI, LLM training costs, neural network experiments and a training-data case study.</p><span class="go">See projects →</span></a>
       <a class="tile" href="#skills"><span class="eyebrow">Skills</span><h3>What I work with</h3><p>Machine learning, Azure, AWS, Kubernetes, Terraform, CI/CD and more.</p><span class="go">View skills →</span></a>
     </div>
   </section>
@@ -249,12 +249,20 @@ footer a{font-family:var(--mono);font-size:14px}
     <div class="page-head">
       <p class="eyebrow">Work samples</p>
       <h2 id="work-h">Projects</h2>
-      <p class="sub">Each project shows a different AI/ML skill: explaining and evaluating models, visual communication, model training, and data analysis.</p>
+      <p class="sub">Each project shows a different AI/ML skill: model selection and benchmarking, explaining and evaluating models, visual communication, model training, and data analysis.</p>
     </div>
     <div class="work-list">
-      <a class="work-card featured" href="#xai">
+      <a class="work-card featured" href="#models">
         <div class="body">
-          <div class="meta"><span class="new">Newest</span><span class="tag">Infographic</span><span>AIML-501 · November 2026</span></div>
+          <div class="meta"><span class="new">Newest</span><span class="tag">Decision matrix + benchmark</span><span>AIML-501 · December 2026</span></div>
+          <h3>Bigger Isn’t Always Better: Choosing the Right Pre-Trained Model</h3>
+          <p>Twelve models across language, vision and tabular data, compared on size, accuracy, speed and explainability, with recommendations by scenario.</p>
+        </div>
+        <span class="go">Open →</span>
+      </a>
+      <a class="work-card" href="#xai">
+        <div class="body">
+          <div class="meta"><span class="tag">Infographic</span><span>AIML-501 · November 2026</span></div>
           <h3>Opening the Black Box: Explainable AI, Validation and Metrics</h3>
           <p>Why LLM decisions are hard to explain, what industry leaders are doing about it, and how validation and metrics show when a model can be trusted.</p>
         </div>
@@ -287,11 +295,42 @@ footer a{font-family:var(--mono);font-size:14px}
     </div>
   </section>
 
+  <!-- WORK: MODELS -->
+  <section class="page" data-view="models" aria-labelledby="wm-h" hidden>
+    <a class="back" href="#work">← All projects</a>
+    <div class="page-head">
+      <div class="meta"><span class="new">Newest artifact</span><span class="tag">Decision matrix + benchmark</span><span>AIML-501 · December 2026</span></div>
+      <h2 id="wm-h">Bigger Isn’t Always Better: Choosing the Right Pre-Trained Model</h2>
+    </div>
+    <dl class="ccs">
+      <div><dt>Context</dt><dd>Teams can choose from thousands of pre-trained models. I compared twelve, from GPT-4o and BERT to MobileNet and XGBoost, to show how size, accuracy, speed and explainability trade off in language, vision and tabular work.</dd></div>
+      <div><dt>Challenge</dt><dd>Published speeds come from different hardware and benchmarks differ by domain, so the numbers cannot simply be lined up. The checkpoints also could not be downloaded in my environment.</dd></div>
+      <div><dt>Solution</dt><dd>I benchmarked every architecture I could on one CPU (memory and latency do not depend on the weights), scored the tree models on real datasets, combined that with published accuracy, and rated each model within its own domain in a color-coded matrix.</dd></div>
+    </dl>
+    <div class="pills" aria-label="Skills demonstrated"><span>Model selection</span><span>Benchmarking</span><span>PyTorch</span><span>XGBoost &amp; LightGBM</span><span>Explainability</span><span>Data visualization</span></div>
+    <div class="media">
+      <div class="frame" id="mdlFrame">
+        <img src="models/Decision_Matrix.jpg" alt="Infographic titled Bigger isn't always better. A decision matrix rates twelve models on size, accuracy, speed, explainability and integration. Charts show model sizes from 1.1 MB to 16.1 GB, vision accuracy rising from 75.3 percent at 11 ms to 84.1 percent at 589 ms, DistilBERT 2.1 times faster than BERT, and LightGBM training in 3.5 seconds versus 112 seconds for Random Forest. It ends with recommendations by scenario." width="1440" height="4034" loading="lazy">
+      </div>
+      <div class="media-bar">
+        <button class="btn" id="mdlToggle" type="button" aria-controls="mdlFrame" aria-expanded="false">Show full infographic</button>
+        <small><a href="models/Decision_Matrix.pdf" target="_blank" rel="noopener">Infographic (PDF)</a> · <a href="models/Model_Selection_Report.pdf" target="_blank" rel="noopener">Full report (PDF)</a> · <a href="models/Explanatory_Note.pdf" target="_blank" rel="noopener">Explanatory note</a></small>
+      </div>
+    </div>
+    <h3>Key findings</h3>
+    <ul class="findings">
+      <li>Accuracy gains shrink as models grow: EfficientNet-B7 was 8.8 points more accurate than MobileNetV3 but 54× slower on CPU.</li>
+      <li>Compression works: DistilBERT kept 97% of BERT’s GLUE score and ran 2.1× faster in my benchmark.</li>
+      <li>For tabular data, XGBoost, LightGBM and Random Forest scored within two points of each other, but LightGBM trained about 30× faster than Random Forest, and the boosted models support exact SHAP explanations.</li>
+    </ul>
+    <div class="pager"><a class="back" href="#work">← All projects</a><a class="back" href="#xai">Next: Explainable AI →</a></div>
+  </section>
+
   <!-- WORK: XAI -->
   <section class="page" data-view="xai" aria-labelledby="w0-h" hidden>
     <a class="back" href="#work">← All projects</a>
     <div class="page-head">
-      <div class="meta"><span class="new">Newest artifact</span><span class="tag">Infographic</span><span>AIML-501 · November 2026</span></div>
+      <div class="meta"><span class="tag">Infographic</span><span>AIML-501 · November 2026</span></div>
       <h2 id="w0-h">Opening the Black Box: Explainable AI, Validation and Metrics</h2>
     </div>
     <dl class="ccs">
@@ -315,7 +354,7 @@ footer a{font-family:var(--mono);font-size:14px}
       <li>Accuracy alone misleads: a model that was 2 points more accurate made nearly 3× as many confident errors on SimpleQA.</li>
       <li>The average transparency score of major AI developers fell from 58 to 40 out of 100 between 2024 and 2025, even as EU transparency rules took effect.</li>
     </ul>
-    <div class="pager"><a class="back" href="#work">← All projects</a><a class="back" href="#llm-infographic">Next: LLM training costs →</a></div>
+    <div class="pager"><a class="back" href="#models">← Previous: Model selection</a><a class="back" href="#llm-infographic">Next: LLM training costs →</a></div>
   </section>
 
   <!-- WORK: LLM -->
@@ -411,7 +450,7 @@ footer a{font-family:var(--mono);font-size:14px}
     <div class="skillgrid">
       <div class="skillset ai">
         <h3>AI and machine learning</h3>
-        <ul><li>Supervised &amp; unsupervised learning</li><li>Neural network tuning</li><li>Loss functions</li><li>Training data analysis</li><li>Explainable AI (XAI)</li><li>Model evaluation &amp; metrics</li><li>LLM training pipelines</li><li>AI cost analysis</li><li>Python</li><li>Spark / Spark SQL</li></ul>
+        <ul><li>Supervised &amp; unsupervised learning</li><li>Neural network tuning</li><li>Loss functions</li><li>Training data analysis</li><li>Model selection &amp; benchmarking</li><li>PyTorch</li><li>XGBoost &amp; LightGBM</li><li>Explainable AI (XAI)</li><li>Model evaluation &amp; metrics</li><li>LLM training pipelines</li><li>AI cost analysis</li><li>Python</li><li>Spark / Spark SQL</li></ul>
       </div>
       <div class="skillset">
         <h3>Cloud and infrastructure</h3>
@@ -444,9 +483,9 @@ footer a{font-family:var(--mono);font-size:14px}
   var views=[].slice.call(document.querySelectorAll('[data-view]'));
   var navLinks=[].slice.call(document.querySelectorAll('[data-nav]'));
   var names=views.map(function(v){return v.getAttribute('data-view')});
-  var workPages=['xai','llm-infographic','tensorflow','chatgpt-data'];
+  var workPages=['models','xai','llm-infographic','tensorflow','chatgpt-data'];
   var menu=document.getElementById('navLinks'), menuBtn=document.getElementById('menuBtn');
-  var titles={xai:'Explainable AI',home:'Home',about:'About',work:'Work',skills:'Skills','llm-infographic':'LLM Infographic',tensorflow:'Neural Network Experiments','chatgpt-data':'ChatGPT Case Study'};
+  var titles={models:'Model Selection',xai:'Explainable AI',home:'Home',about:'About',work:'Work',skills:'Skills','llm-infographic':'LLM Infographic',tensorflow:'Neural Network Experiments','chatgpt-data':'ChatGPT Case Study'};
   function show(first){
     var name=(location.hash||'').replace('#','');
     if(names.indexOf(name)<0) name='home';
@@ -462,7 +501,7 @@ footer a{font-family:var(--mono);font-size:14px}
     var open=menu.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded',open?'true':'false');
   });
-  [['xaiFrame','xaiToggle']].forEach(function(p){
+  [['xaiFrame','xaiToggle'],['mdlFrame','mdlToggle']].forEach(function(p){
     var f=document.getElementById(p[0]), b=document.getElementById(p[1]); if(!f||!b) return;
     b.addEventListener('click',function(){ var o=f.classList.toggle('open'); b.setAttribute('aria-expanded',o?'true':'false'); b.textContent=o?'Collapse infographic':'Show full infographic'; });
   });
